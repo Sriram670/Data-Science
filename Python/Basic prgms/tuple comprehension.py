@@ -1,0 +1,5 @@
+days=('Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday')
+day=tuple(day for day in days)
+print(day)
+days_without_day=tuple([day[:-3] for day in days])
+print(days_without_day)

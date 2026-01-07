@@ -1,0 +1,10 @@
+fruits=('Apple','Banana','Pineapple')
+print(fruits)
+fruit1=('strawberry','Mango')
+x=list(fruits)
+y=list(fruit1)
+x.extend(y)
+print(x)
+fruits=tuple(x)
+print(fruits)
+

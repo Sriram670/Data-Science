@@ -1,0 +1,11 @@
+my_dict={"Name":"sri","Age":26,"place":'Tvm'}
+print(my_dict)
+print("Name:",my_dict['Name'])
+print("Age:",my_dict['Age'])
+print("Place:",my_dict['place'])
+my_dict["age"]=25
+print(my_dict)
+my_dict["place"]='Kollam'
+print(my_dict)
+my_dict.pop('Age')
+print(my_dict)
